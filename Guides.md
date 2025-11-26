@@ -1,10 +1,8 @@
-# Welcome To Sunny's FoamNotes storages to share information and ideas. 
+# Guide Lines
+---
 
-## here is guide lines of my notes storages. 
-
-## Here is my notes saving structures. 
-
-Here is note taking structures. 
+This is note taking structures.
+``` 
 - data - data.md
     - techinfo - techinfo.md
         - network - network.md
@@ -24,3 +22,4 @@ Here is note taking structures.
             - language - language.md
             - network - network.md
     - career - career.md
+```
